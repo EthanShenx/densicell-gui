@@ -1,6 +1,8 @@
 # DensiCell GUI
 
-This repository runs the DensiCell microscopy GUI on Streamlit Community Cloud. The app uses the released Python package and its bundled nuclear-density model. Visitors can try the two example fields or upload images for analysis on the server.
+**[Open DensiCell GUI](https://densicell-gui-version.streamlit.app/)** to try the two example fields or upload a microscopy image. No installation is needed.
+
+This repository runs DensiCell on Streamlit Community Cloud. The app analyzes images on the server using the released Python package and its bundled nuclear-density model.
 
 [Illustrated GUI tutorial](https://ethanshenx.github.io/densicell-docs/gui-version.html) · [DensiCell on PyPI](https://pypi.org/project/densicell/)
 
