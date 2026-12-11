@@ -1,4 +1,4 @@
 --find-links https://download.pytorch.org/whl/cpu/torch/
 torch==2.15.0+cpu ; sys_platform == "linux" and platform_machine == "x86_64"
 streamlit==1.67.0
-densicell[gui]==0.4.0.27  # gui-runtime: ac1ace5c5dbce1a606211b7874a4594ac75bcc4c8f3d13438fff32010cbf7716
+densicell[gui]==0.4.0.28  # gui-runtime: ac1ace5c5dbce1a606211b7874a4594ac75bcc4c8f3d13438fff32010cbf7716
